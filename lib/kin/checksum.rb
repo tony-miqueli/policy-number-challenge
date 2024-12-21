@@ -17,7 +17,7 @@ module Kin
     # @param digits [Object] An object containing digit values (d1 to d9).
     def initialize(digits)
       raise Kin::PolicyNumber::InputError unless digits.instance_of?(Kin::Digits)
-      
+
       # Assign digit values in reverse order for checksum calculation
       @d1 = digits.d9.digit.value
       @d2 = digits.d8.digit.value

@@ -3,6 +3,5 @@
 # Kin::Error
 module Kin
   class Error < StandardError
-
   end
 end

@@ -1,7 +1,6 @@
 # frozen_string_literal: true
 
 RSpec.describe Kin::Checksum do
-
   let(:digits) { build(:digits_valid) }
 
   subject { described_class.new(digits) }

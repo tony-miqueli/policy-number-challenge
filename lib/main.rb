@@ -5,11 +5,11 @@ require_all './kin'
 require 'debug'
 
 begin
-	Kin::Service.new.call
+  Kin::Service.new.call
 rescue Kin::Error => e
-	puts "Hello Kin::Error #{e}"
+  puts "Hello Kin::Error #{e}"
 rescue StandardError => e
-	puts "Hello StandardError #{e}"
+  puts "Hello StandardError #{e}"
 ensure
-	puts 'done'
+  puts 'done'
 end
